@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article class="artigo">
+  <div class="wrap estreito">
+    <p class="rot"><i></i><a href="{{ '/posts/' | relative_url }}">Posts</a> · {{ page.date | date: '%d/%m/%Y' }}</p>
+    <h1 class="art-tit">{{ page.title }}</h1>
+    {% if page.resumo %}<p class="art-lead">{{ page.resumo }}</p>{% endif %}
+    {% if page.temas %}<p class="art-temas">{% for t in page.temas %}<a href="{{ '/temas/' | relative_url }}#{{ t | slugify }}">{{ t }}</a>{% endfor %}</p>{% endif %}
+    {% if page.capa %}<figure class="capa"><img src="{{ page.capa | relative_url }}" alt="{{ page.capa_alt }}"></figure>{% endif %}
+    <div class="texto">
+{{ content }}
+    </div>
+    <div class="art-fim">
+      <p>Quer comentar? Me chama no <a href="{{ site.links.linkedin }}">LinkedIn</a> ou no <a href="{{ site.links.instagram }}">Instagram</a>.</p>
+      <a class="ler" href="{{ '/posts/' | relative_url }}"><span aria-hidden="true">←</span> Todos os posts</a>
+    </div>
+  </div>
+</article>

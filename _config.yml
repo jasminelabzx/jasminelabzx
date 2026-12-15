@@ -1,0 +1,34 @@
+title: Jasmine
+description: >-
+  Direito Público, dados, IA aplicada e copywriting de resposta direta.
+  Posts sobre IA, negócios, vendas e carreira, e o portfólio de resultados.
+url: "https://jasminelabz.com"
+baseurl: ""
+lang: pt_BR
+timezone: America/Sao_Paulo
+author:
+  name: Jasmine
+permalink: /posts/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+feed:
+  path: feed.xml
+
+# Contatos (rodapé e página de resultados)
+links:
+  instagram: https://instagram.com/jasminelabzx
+  instagram_label: "@jasminelabzx"
+  linkedin: https://www.linkedin.com/in/jasmineportz
+  linkedin_label: linkedin.com/in/jasmineportz
+  # Para mostrar o WhatsApp, preencha as duas linhas abaixo:
+  whatsapp: https://wa.me/5511957826931
+  whatsapp_label: "(11) 95782-6931"
+
+exclude:
+  - README.md
+  - LEIA-ME.md
+  - .gitignore

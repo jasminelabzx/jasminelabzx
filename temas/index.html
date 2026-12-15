@@ -1,0 +1,19 @@
+---
+layout: default
+title: Temas
+---
+{% assign temas = "" | split: "" %}
+{% for post in site.posts %}{% for t in post.temas %}{% assign temas = temas | push: t %}{% endfor %}{% endfor %}
+{% assign temas = temas | uniq | sort_natural %}
+<section class="pagina wrap">
+  {% include faixa.html id="indice" n="Índice" titulo="Temas" %}
+  <p class="col art-temas">{% for t in temas %}<a href="#{{ t | slugify }}">{{ t }}</a>{% endfor %}</p>
+</section>
+{% for t in temas %}
+{% assign slug = t | slugify %}{% assign num = forloop.index | prepend: "0" | slice: -2, 2 %}
+<section class="sec wrap">
+  {% include faixa.html id=slug n=num titulo=t %}
+  {% assign doTema = site.posts | where_exp: "p", "p.temas contains t" %}
+  <div class="col">{% include lista-posts.html posts=doTema %}</div>
+</section>
+{% endfor %}

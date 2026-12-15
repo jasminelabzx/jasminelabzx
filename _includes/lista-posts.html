@@ -1,0 +1,10 @@
+<div class="posts">
+{% for post in include.posts %}
+  <article class="post-item">
+    <p class="meta">{{ post.date | date: '%d/%m/%Y' }}{% if post.temas %}<span>{{ post.temas | join: ' · ' }}</span>{% endif %}</p>
+    <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+    {% if post.resumo %}<p>{{ post.resumo }}</p>{% endif %}
+    <a class="ler" href="{{ post.url | relative_url }}">Ler o post <span aria-hidden="true">→</span></a>
+  </article>
+{% endfor %}
+</div>

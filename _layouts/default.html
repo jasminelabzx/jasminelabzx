@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+<link rel="preload" href="{{ '/assets/fonts/barlow-extralight.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/nunito.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+{% feed_meta %}
+</head>
+<body{% if page.url == "/" %} class="inicio"{% endif %}>
+<div class="grade" aria-hidden="true"></div>
+<header class="topo">
+  <div class="wrap topo-in">
+    <a class="marca" href="{{ '/' | relative_url }}">Jasmine</a>
+    <nav class="menu" aria-label="Menu">
+      <a href="{{ '/' | relative_url }}#sobre">Sobre</a>
+      <a href="{{ '/' | relative_url }}#experiencia">Experiência</a>
+      <a href="{{ '/posts/' | relative_url }}">Posts</a>
+      <a href="{{ '/' | relative_url }}#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+<main>
+{{ content }}
+</main>
+<footer class="rodape">
+  <div class="wrap rodape-in">
+    <p>Jasmine · São Paulo</p>
+    <p class="rodape-links">
+      <a href="{{ site.links.instagram }}">Instagram</a>
+      <a href="{{ site.links.linkedin }}">LinkedIn</a>
+      {% if site.links.whatsapp != "" %}<a href="{{ site.links.whatsapp }}">WhatsApp</a>{% endif %}
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    </p>
+    <p>© {{ site.time | date: '%Y' }}</p>
+  </div>
+</footer>
+</body>
+</html>
