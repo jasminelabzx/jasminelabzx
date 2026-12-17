@@ -44,4 +44,12 @@ O site já gera sozinho: `sitemap.xml` (lista de páginas para o Google), `robot
 
 ## Contatos
 
-Instagram, LinkedIn e WhatsApp ficam em `_config.yml`, na parte `links`. O WhatsApp só aparece se os dois campos estiverem preenchidos.
+WhatsApp, e-mail, LinkedIn e Instagram ficam em `_config.yml`, na parte `links`. Cada um só aparece se estiver preenchido. Para mostrar o e-mail, escreva o endereço entre as aspas de `email: ""`.
+
+## Nome escrito à mão
+
+O nome (no topo da página e na barra do menu) está em desenho (SVG), não em arquivo de fonte: `_includes/nome/herr.html`, feito com a fonte Herr Von Muellerhoff (licença livre OFL).
+
+## Página única
+
+Tudo fica no `index.html`, uma seção embaixo da outra. O menu rola até cada seção. Só os posts têm página própria (`/posts/`).

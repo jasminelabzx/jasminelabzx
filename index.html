@@ -2,204 +2,174 @@
 layout: default
 title: Jasmine Labz
 ---
-<section class="hero">
+<section class="hero" id="inicio">
   <div class="wrap hero-in">
-    <div class="hero-texto">
-      <p class="rot"><i></i>Portfólio e publicações</p>
-      <h1 class="nome">Jasmine</h1>
-      <p class="linha-tag">Empreendedora · Advogada de formação<sup>*</sup></p>
-      <p class="hero-txt">Decisões jurídicas e de negócio dependem de duas coisas: informação confiável e a capacidade de convencer quem decide. Trabalho entre essas duas frentes.</p>
-      <p class="local"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="#BE3E0F" stroke-width="1.3"><path d="M8 14.5s-4.5-4.6-4.5-8a4.5 4.5 0 0 1 9 0c0 3.4-4.5 8-4.5 8z"/><circle cx="8" cy="6.5" r="1.6"/></svg>São Paulo, Brasil</p>
-      <p class="acoes">
-        <a class="btn principal" href="#contato">Fale comigo <span aria-hidden="true">→</span></a>
-        <a class="btn" href="{{ site.links.linkedin }}">LinkedIn <span aria-hidden="true">↗</span></a>
-        <a class="btn" href="{{ site.links.instagram }}">Instagram <span aria-hidden="true">↗</span></a>
-      </p>
-    </div>
+    <h1 class="nome">
+      <span class="vh">Jasmine Portz</span>
+      {% include nome/herr.html %}
+    </h1>
+    <a class="chamada-bast" href="{{ '/posts/' | relative_url }}">{% include icone/bastidores.html %}<span>Minhas teses, sem filtro</span> <span class="seta" aria-hidden="true">→</span></a>
+    <p class="linha-tag">Empreendedora · Advogada de formação<sup>*</sup></p>
+    <ul class="chips" aria-label="Áreas">
+      <li tabindex="0">Direito Público</li><li tabindex="0">LegalOps</li><li tabindex="0">Direct Response</li>
+    </ul>
+    <p class="hero-txt">Decisões jurídicas e de negócio dependem de duas coisas: informação confiável e a capacidade de convencer quem decide. Trabalho entre essas duas frentes.</p>
+    <p class="local"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.5s-4.5-4.6-4.5-8a4.5 4.5 0 0 1 9 0c0 3.4-4.5 8-4.5 8z"/><circle cx="8" cy="6.5" r="1.6"/></svg>São Paulo | Balneário Camboriú</p>
+    {% include contatos.html classe="hero-redes" %}
   </div>
-  <div class="hero-pano" aria-hidden="true"><img src="/assets/img/panorama-sp.webp" srcset="/assets/img/panorama-sp-1200.webp 1200w, /assets/img/panorama-sp.webp 2172w" sizes="(max-width:700px) 800px, 100vw" alt="" width="2172" height="724" decoding="async"></div>
 </section>
 
-<nav class="abas" aria-label="Seções">
-  <div class="wrap abas-in" role="tablist">
-    <a href="#sobre" role="tab" data-aba="sobre">Sobre</a>
-    <a href="#resultados" role="tab" data-aba="resultados">Resultados</a>
-    <a href="#formacao" role="tab" data-aba="formacao">Formação</a>
-    <a href="#artes" role="tab" data-aba="artes">Artes</a>
-    <a href="#posts" role="tab" data-aba="posts">Posts</a>
-    <a href="#contato" role="tab" data-aba="contato">Contato</a>
-  </div>
-</nav>
-
-<section class="aba sec wrap" id="sobre" role="tabpanel">
-  {% include faixa.html n="01" total="06" titulo="Sobre" %}
+<section class="sec wrap" id="sobre">
+  {% include faixa.html titulo="Sobre" %}
   <div class="col">
     <p class="lead">Desenvolvo soluções em LegalOps, dados e IA aplicada, impulsionadas por copywriting de resposta direta.</p>
-    <p>Minha base é a escrita jurídica. Atuei em órgãos de decisão política e de gestão no setor público, em Direito Administrativo e Tributário, desenhando a engenharia jurídica para que a decisão saia do papel e produza o efeito concreto pretendido, sem efeitos colaterais.</p>
+    <p>Minha base é a escrita jurídica. Atuei em órgãos de decisão política e de gestão no setor público, com ênfase em Direito Administrativo e Tributário. Desenho a engenharia jurídica que leva a decisão do papel ao efeito concreto, com o tato político que cada caso exige.</p>
   </div>
-  <div class="numeros frentes">
+  <div class="frentes">
     <div><p class="num-rot">01 · Legal</p><h3>Engenharia jurídica</h3><p>Caminhos jurídicos desenhados para que a decisão produza o efeito pretendido.</p></div>
     <div><p class="num-rot">02 · Dados</p><h3>Dados e IA aplicada</h3><p>Milhares de informações dispersas transformadas em respostas claras, no momento de decidir.</p></div>
     <div><p class="num-rot">03 · DR</p><h3>Resposta direta</h3><p>Comunicação que leva o leitor a agir, com cada palavra mensurada e validada por resultados.</p></div>
   </div>
+  {% assign ultimo = site.posts.first %}{% if ultimo %}
+  {% assign meses = "jan.,fev.,mar.,abr.,maio,jun.,jul.,ago.,set.,out.,nov.,dez." | split: "," %}{% assign mi = ultimo.date | date: '%-m' | minus: 1 %}
+  <!-- From Uiverse.io by dexter-st - https://uiverse.io/dexter-st/slippery-bird-76
+       MIT License, Copyright (c) dexter-st -->
+  <div class="tk-lugar">
+  <a class="tk-card" href="{{ ultimo.url | relative_url }}" aria-label="Último post: {{ ultimo.titulo | default: ultimo.title | escape }}">
+    <span class="tk-notes" aria-hidden="true">♪♪♪♪♪</span>
+    <span class="tk-notes" aria-hidden="true">♪♪♪♪</span>
+    <span class="tk-notes" aria-hidden="true">♪♪♪♪♪</span>
+
+    <span class="tk-symbol" aria-hidden="true">✁</span>
+    <span class="tk-body">
+      <em>Último post</em>
+      <span class="tk-tit">{{ ultimo.titulo | default: ultimo.title }}</span>
+      <time datetime="{{ ultimo.date | date: '%Y-%m-%d' }}">{{ ultimo.date | date: '%-d' }} {{ meses[mi] }} {{ ultimo.date | date: '%Y' }}</time>
+    </span>
+    <span class="tk-footer">
+      <span class="tk-number">Ler<span class="tk-bold" aria-hidden="true">→</span></span>
+      <span class="tk-barcode" aria-hidden="true"></span>
+    </span>
+
+    <span class="tk-bg tk-holographic" aria-hidden="true"></span>
+    <svg class="tk-filter" aria-hidden="true" focusable="false">
+      <filter id="tk-bump">
+        <feTurbulence result="noise" numOctaves="3" baseFrequency="0.7" type="fractalNoise"></feTurbulence>
+        <feSpecularLighting in="noise" result="specular" lighting-color="#fffffc" specularExponent="25" specularConstant="0.8" surfaceScale="0.15">
+          <fePointLight z="210" y="100" x="100"></fePointLight>
+        </feSpecularLighting>
+        <feComposite result="noise2" operator="in" in="specular" in2="SourceGraphic"></feComposite>
+        <feBlend mode="screen" in2="noise2" in="SourceGraphic"></feBlend>
+      </filter>
+    </svg>
+  </a>
+  </div>{% endif %}
 </section>
 
-<section class="aba sec wrap" id="resultados" role="tabpanel">
-  {% include faixa.html n="02" total="06" titulo="Resultados" sub="O que entreguei em cada cargo" %}
+<section class="sec wrap" id="resultados">
+  {% include faixa.html titulo="Resultados" sub="O que entreguei em cada experiência da minha trajetória profissional" %}
 
   <article class="cargo">
-    <p class="item-n">01</p>
+    <header class="cargo-cab">
+      <p class="cargo-n">01</p>
+      <div>
+        <h3>Advogada pública · Execução Fiscal</h3>
+        <p class="papel">Servidora pública efetiva</p>
+      </div>
+    </header>
     <div class="cargo-grid">
-    <div class="cargo-lado">
-      <p class="lado-txt">Estruturação do fluxo de cobrança da dívida tributária e execução fiscal</p>
-      <p class="num"><small>R$</small>6<small>mi</small></p>
-      <p class="num-leg">recuperados com estratégia tributária</p>
-    </div>
-    <div class="cargo-corpo">
-      <h3>Advogada pública · Execução Fiscal</h3>
-      <p class="papel">Servidora pública efetiva</p>
+      <div class="tiles">
+        <div class="holo" tabindex="0"><p class="h-num"><small>R$</small>6<small>mi</small></p><p class="h-leg">recuperados com estratégia tributária</p></div>
+        <div class="holo" tabindex="0"><p class="h-num">2<small>mil</small></p><p class="h-leg">processos tributários com tramitação eficiente</p></div>
+      </div>
       <ul class="pontos">
         <li><b>Recuperação de R$ 6 milhões com estratégia tributária.</b> Conduzi processo tributário judicial que resultou na recuperação de aproximadamente R$ 6 milhões para o Município de Balneário Barra do Sul/SC.</li>
-        <li><b>Criação do fluxo de cobrança da dívida ativa.</b> Estruturei fluxos e estratégias de recuperação de créditos, com ranqueamento da carteira de dívidas, permitindo a tramitação eficiente de cerca de 2 mil processos tributários. Obtive as primeiras medidas judiciais de constrição patrimonial em favor do Município em 17 anos.</li>
-        <li><b>Dados e localização de devedores.</b> Saneei e qualifiquei os cadastros de devedores, viabilizando o acesso a bases de dados públicas e privadas, e identifiquei devedores, patrimônio e vínculos empresariais.</li>
-        <li><b>Regulamentação do teletrabalho.</b> Estruturei a lei municipal do teletrabalho (Lei nº 1.655, de 11 de agosto de 2022).</li>
+        <li><b>Criação do fluxo de cobrança da dívida ativa.</b> Estruturei fluxos e estratégias de recuperação de créditos, com ranqueamento da carteira de dívidas, permitindo a tramitação eficiente de cerca de 2 mil processos tributários, que antes estavam parados, rumo à prescrição, ou sendo conduzidos de forma ineficiente. Obtive as primeiras medidas judiciais de constrição patrimonial em favor do Município em 17 anos, tornando praxe a obtenção de medidas judiciais de bloqueio de ativos de devedores e, com isso, fortalecendo a cobrança dos tributos municipais.</li>
+        <li><b>Dados e localização de devedores.</b> Atuei no saneamento e na qualificação dos cadastros de devedores, viabilizei o acesso a bases de dados públicas e privadas e identifiquei devedores, patrimônio e vínculos empresariais.</li>
+        <li><b>Regulamentação do teletrabalho.</b> Estruturei a lei municipal do teletrabalho (Lei Municipal nº 1.655, de 11 de agosto de 2022), que tirou a gestão de pessoas de um município de rotinas ainda analógicas e a trouxe para o trabalho remoto.</li>
       </ul>
-    </div>
     </div>
   </article>
 
   <article class="cargo">
-    <p class="item-n">02</p>
+    <header class="cargo-cab">
+      <p class="cargo-n">02</p>
+      <div>
+        <h3>Assessora técnico-jurídica · Finanças Públicas</h3>
+        <p class="papel">Secretaria Municipal de Planejamento, Orçamento e Finanças de Curitiba</p>
+      </div>
+    </header>
     <div class="cargo-grid">
-    <div class="cargo-lado">
-      <p class="lado-txt">Coautora do plano que reverteu um déficit de R$ 2,1 bi em Curitiba</p>
-      <p class="lado-txt">Estoque zerado de processos tributários de 2ª instância</p>
-    </div>
-    <div class="cargo-corpo">
-      <h3>Assessora técnico-jurídica · Finanças Públicas</h3>
-      <p class="papel">Secretaria Municipal de Planejamento, Orçamento e Finanças de Curitiba</p>
+      <div class="tiles">
+        <div class="holo" tabindex="0"><p class="h-num"><small>R$</small>2,1<small>bi</small></p><p class="h-leg">de déficit revertido</p></div>
+        <div class="holo" tabindex="0"><p class="h-num">A</p><p class="h-leg">nota máxima do Tesouro, saindo da pior liquidez entre as capitais</p></div>
+        <div class="holo" tabindex="0"><p class="h-num">+65,9<small>%</small></p><p class="h-leg">de investimentos na capital em dois anos</p></div>
+        <div class="holo" tabindex="0"><p class="h-num"><small>R$</small>18<small>mi</small></p><p class="h-leg">arrecadados com a regulamentação dos aplicativos</p></div>
+      </div>
       <ul class="pontos">
-        <li><b>Plano de Recuperação de Curitiba.</b> Fui coautora do plano que enfrentou um déficit de R$ 2,1 bilhões, o equivalente a quatro anos de IPTU, e levou Curitiba da pior liquidez entre as capitais à nota máxima de capacidade de pagamento do Tesouro Nacional. Os investimentos da capital cresceram 65,9% em dois anos. O plano criou a 1ª Lei de Responsabilidade Fiscal municipal de uma capital, o 1º fundo emergencial municipal, saneou a cobrança da dívida tributária e lançou o programa Nota Curitibana.</li>
+        <li><b>Plano de Recuperação de Curitiba.</b> Fui coautora do plano que enfrentou um déficit de R$ 2,1 bilhões e levou Curitiba da pior liquidez entre as capitais à nota máxima de capacidade de pagamento do Tesouro Nacional. Os investimentos da capital cresceram 65,9% em dois anos. O plano criou a 1ª Lei de Responsabilidade Fiscal municipal de uma capital, o 1º fundo emergencial municipal, saneou a cobrança da dívida tributária e lançou o programa Nota Curitibana.</li>
         <li><b>Decisões tributárias de 2ª instância.</b> Saneei o fluxo de decisões tributárias de 2ª instância e zerei o estoque de processos.</li>
         <li><b>Legislação financeira e tributária.</b> Redigi projetos de lei e normas nas áreas financeira e tributária.</li>
         <li><b>Regulamentação do transporte por aplicativos.</b> Participei da regulamentação dos aplicativos de transporte, que gerou mais de R$ 18 milhões em arrecadação ao Município.</li>
       </ul>
-      <div class="mini">
-        <div><p class="mini-num"><small>R$</small>2,1<small>bi</small></p><p class="num-rot">Déficit revertido</p><p>O equivalente a quatro anos de IPTU.</p></div>
-        <div><p class="mini-num">A</p><p class="num-rot">Nota máxima do Tesouro</p><p>Saindo da pior liquidez entre as capitais.</p></div>
-        <div><p class="mini-num">1º</p><p class="num-rot">Fundo anticrise</p><p>Criado pelo Plano de Recuperação.</p></div>
-      </div>
-    </div>
     </div>
   </article>
 
   <article class="cargo">
-    <p class="item-n">03</p>
+    <header class="cargo-cab">
+      <p class="cargo-n">03</p>
+      <div>
+        <h3>Assessora jurídica · Contratos e Processos Sancionadores</h3>
+        <p class="papel">Ministério Público Federal · Servidora pública federal de carreira</p>
+      </div>
+    </header>
     <div class="cargo-grid">
-    <div class="cargo-lado">
-      <p class="lado-txt">Decisões de administração e gestão</p>
-      <p class="lado-txt">Contratos, licitações e sanções</p>
-      <p class="lado-txt">IA aplicada</p>
-    </div>
-    <div class="cargo-corpo">
-      <h3>Assessora jurídica · Contratos e Processos Sancionadores</h3>
-      <p class="papel">Ministério Público Federal · Servidora pública federal de carreira</p>
+      <ul class="tags">
+        <li>Decisões de administração e gestão</li>
+        <li>Contratos, licitações e sanções</li>
+        <li>Fluxos procedimentais</li>
+        <li>IA aplicada</li>
+      </ul>
       <ul class="pontos">
-        <li><b>Decisões de administração e gestão.</b> Desenho a engenharia jurídica que torna possíveis as decisões de administração e gestão da unidade, do problema mapeado à decisão pronta para executar.</li>
-        <li><b>Contratos e processos sancionadores.</b> Conduzo o fluxo processual de apuração de infrações e de aplicação de penalidades administrativas e contratuais.</li>
-        <li><b>Fluxos procedimentais.</b> Mapeio e redesenho fluxos, com padronização e rastreabilidade de ponta a ponta.</li>
-        <li><b>IA aplicada.</b> Uso inteligência artificial para analisar, organizar e acelerar demandas prioritárias em contratos, patrimônio, engenharia e comunicação.</li>
+        <li><b>Decisões de administração e gestão.</b> Desenho a engenharia jurídica que torna possíveis as decisões de administração e gestão da unidade, do problema mapeado à decisão que gera resultado.</li>
+        <li><b>Contratos e processos sancionadores.</b> Conduzo a apuração de infrações e a aplicação de penalidades administrativas e contratuais, estimulando o compliance e o devido cumprimento das obrigações pactuadas.</li>
+        <li><b>Fluxos procedimentais.</b> Mapeio e redesenho fluxos procedimentais para dar eficiência às rotinas administrativas.</li>
+        <li><b>IA aplicada.</b> O uso proficiente de inteligência artificial me permite transitar entre áreas diversas da minha formação original: analiso, organizo e acelero demandas prioritárias de contratos, patrimônio, engenharia, TI e comunicação.</li>
       </ul>
     </div>
-    </div>
   </article>
-
-  <div class="trajetoria">
-    <p class="rot"><i></i>Trajetória</p>
-    <dl class="specs duas">
-      <div><dt>Concursos públicos</dt><dd>9 aprovações. Técnico: MPU, TJSC, DPERJ. Analista judiciário: DPERJ, TJSC, DPU. Advogada pública: 3 concursos para procuradorias.</dd></div>
-      <div><dt>Idiomas</dt><dd>Português (nativo), inglês C1</dd></div>
-    </dl>
-  </div>
 </section>
 
-<section class="aba sec wrap" id="formacao" role="tabpanel">
-  <div class="painel">
-    <p class="painel-rot">03 / 06</p>
-    <h2 class="painel-tit">Formação e skills</h2>
-    <p class="painel-sub">Formação</p>
-    <dl class="specs duas">
-      <div><dt>Bacharelado em Direito</dt><dd>Universidade Federal do Paraná (UFPR)</dd></div>
-      <div><dt>Pós-graduação</dt><dd>Direito Público (ESMAFE) e Direito Notarial e Registral</dd></div>
-    </dl>
-    <p class="painel-sub">Skills</p>
-    <dl class="specs duas">
-      <div><dt>Engenharia jurídica</dt><dd>Direito Público e Administrativo, Direito Tributário e finanças públicas, execução fiscal, licitações e contratos, processos sancionadores</dd></div>
-      <div><dt>Legal Operations</dt><dd>Mapeamento e redesenho de fluxos, padronização e rastreabilidade, estruturação de procuradoria</dd></div>
-      <div><dt>Dados e IA aplicada</dt><dd>IA no trabalho jurídico, saneamento de bases de dados, localização de devedores e patrimônio, apoio à decisão</dd></div>
-      <div><dt>Resposta direta</dt><dd>Copy de resposta direta, ofertas e anúncios, tráfego e análise de métricas</dd></div>
-    </dl>
-  </div>
+<section class="sec wrap" id="formacao">
+  {% include faixa.html titulo="Formação e skills" %}
+  <p class="sub-rot">Formação</p>
+  <dl class="specs cartoes">
+    <div><dt>Bacharelado em Direito</dt><dd>Universidade Federal do Paraná (UFPR)</dd></div>
+    <div><dt>Pós-graduações</dt><dd>Direito Público (ESMAFE)<br>Direito Notarial e Registral</dd></div>
+    <div><dt>Concursos públicos</dt><dd>9 nomeações (diversas aprovações). Técnico: MPU, TJSC, DPERJ. Analista judiciário: DPERJ, TJSC, DPU. Advogada pública: 3 concursos para procuradorias.</dd></div>
+    <div><dt>Idiomas</dt><dd>Português (nativo)<br>Inglês avançado (C1)</dd></div>
+  </dl>
+  <p class="sub-rot">Skills</p>
+  <dl class="specs cartoes">
+    <div><dt>Engenharia jurídica</dt><dd>Direito Público e Administrativo, Direito Tributário e finanças públicas, execução fiscal, licitações e contratos, processos sancionadores.</dd></div>
+    <div><dt>Legal Operations</dt><dd>Mapeamento e redesenho de fluxos, padronização e rastreabilidade, estruturação de fluxos de advocacia e procuradoria.</dd></div>
+    <div><dt>Dados</dt><dd>Saneamento de bases de dados, inteligência patrimonial, gestão de presença online e proteção de ativos digitais.</dd></div>
+    <div><dt>Resposta direta</dt><dd>Copywriting de resposta direta, ofertas e anúncios, tráfego e análise de métricas.</dd><dd class="frase-dr"><em>Escrevo para que a pessoa aja; depois mensuro para saber se agiu.</em></dd></div>
+  </dl>
 </section>
 
-<section class="aba sec wrap" id="artes" role="tabpanel">
-  <div class="painel">
-    <p class="painel-rot">04 / 06</p>
-    <h2 class="painel-tit">Artes</h2>
-    <p class="painel-lin">Artes cênicas e pintura</p>
-    <dl class="specs duas">
-      <div><dt>Artes cênicas</dt><dd>Curso técnico em Teatro na Escola Célia Helena</dd></div>
-      <div><dt>Pintura</dt><dd>Pintura na Casa Locomotiva</dd></div>
-    </dl>
-  </div>
+<section class="sec wrap" id="artes">
+  <header class="cab">
+    <h2 class="cab-tit cab-assin"><span class="vh">Ars longa, vita brevis</span>{% include nome/ars.html %}</h2>
+  </header>
+  <dl class="specs cartoes">
+    <div><dt>Artes cênicas</dt><dd>Curso técnico em Teatro na Escola Célia Helena</dd></div>
+    <div><dt>Artes plásticas</dt><dd>Pintura na Casa Locomotiva</dd></div>
+  </dl>
 </section>
 
-<section class="aba sec wrap" id="posts" role="tabpanel">
-  {% include faixa.html n="05" total="06" titulo="Posts" sub="IA, negócios e Legal Ops" %}
-  <div class="col">
-    {% assign recentes = site.posts | slice: 0, 5 %}
-    {% include lista-posts.html posts=recentes %}
-    <p class="mais"><a class="ler" href="{{ '/posts/' | relative_url }}">Todos os posts <span aria-hidden="true">→</span></a></p>
-  </div>
+<section class="sec wrap contato" id="contato">
+  {% include faixa.html titulo="Contato" %}
+  {% include contatos.html classe="grandes" %}
+  <p class="mais"><a class="chamada-bast fim" href="{{ '/posts/' | relative_url }}">{% include icone/bastidores.html %}<span>Minhas teses, sem filtro</span> <span class="seta" aria-hidden="true">→</span></a></p>
 </section>
-
-<section class="aba sec wrap contato" id="contato" role="tabpanel">
-  <p class="rot centro"><i></i>06 / 06</p>
-  <ul class="contatos">
-    <li><span>Instagram</span><a href="{{ site.links.instagram }}">{{ site.links.instagram_label }}</a></li>
-    <li><span>LinkedIn</span><a href="{{ site.links.linkedin }}">{{ site.links.linkedin_label }}</a></li>
-    {% if site.links.whatsapp != "" %}<li><span>WhatsApp</span><a href="{{ site.links.whatsapp }}">{{ site.links.whatsapp_label }}</a></li>{% endif %}
-  </ul>
-</section>
-
-<script>
-(function(){
-  var abas=[].slice.call(document.querySelectorAll('.abas [data-aba]'));
-  var paineis=[].slice.call(document.querySelectorAll('.aba'));
-  if(!abas.length) return;
-  document.documentElement.classList.add('com-abas');
-  var barra=document.querySelector('.abas');
-  function mostra(id,rolar){
-    var achou=false;
-    paineis.forEach(function(p){var ok=p.id===id;p.hidden=!ok;if(ok)achou=true;});
-    if(!achou){id='sobre';paineis.forEach(function(p){p.hidden=p.id!==id;});}
-    abas.forEach(function(a){var ok=a.getAttribute('data-aba')===id;a.setAttribute('aria-selected',ok?'true':'false');a.classList.toggle('ativa',ok);if(ok){var t=a.parentNode;if(a.offsetLeft<t.scrollLeft||a.offsetLeft+a.offsetWidth>t.scrollLeft+t.clientWidth)t.scrollLeft=a.offsetLeft-20;}});
-    if(rolar&&barra.getBoundingClientRect().top<0) window.scrollTo(0,barra.offsetTop);
-  }
-  function doHash(rolar){mostra(location.hash.replace('#',''),rolar);}
-  document.addEventListener('click',function(e){
-    var a=e.target.closest&&e.target.closest('a[href^="#"]');
-    if(!a) return;
-    var id=a.getAttribute('href').slice(1);
-    if(!document.getElementById(id)||!document.getElementById(id).classList.contains('aba')) return;
-    e.preventDefault();
-    history.replaceState(null,'','#'+id);
-    mostra(id,false);
-    var topo=barra.getBoundingClientRect().top+window.pageYOffset;
-    if(!a.closest('.abas')||window.pageYOffset>topo) window.scrollTo(0,topo);
-  });
-  window.addEventListener('hashchange',function(){doHash(true);});
-  doHash(false);
-  if(location.hash&&document.getElementById(location.hash.slice(1))) window.scrollTo(0,barra.getBoundingClientRect().top+window.pageYOffset);
-})();
-</script>

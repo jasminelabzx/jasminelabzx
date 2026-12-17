@@ -1,13 +1,13 @@
 title: Jasmine Labz
 description: >-
   Jasmine desenvolve soluções em LegalOps, dados e IA aplicada, impulsionadas
-  por copywriting de resposta direta. Portfólio e artigos.
+  por copywriting de resposta direta. Resultados e artigos.
 url: "https://jasminelabz.com"
 baseurl: ""
 lang: pt_BR
 timezone: America/Sao_Paulo
 author:
-  name: Jasmine
+  name: Jasmine Portz
   url: "https://jasminelabz.com/"
 permalink: /posts/:title/
 markdown: kramdown
@@ -27,7 +27,7 @@ defaults:
     values:
       image: /assets/img/og-jasmine.jpg
 
-# Contatos (rodapé e página de resultados)
+# Contatos (topo, seção Contato e rodapé)
 links:
   instagram: https://instagram.com/jasminelabzx
   instagram_label: "@jasminelabzx"
@@ -36,6 +36,8 @@ links:
   # Para mostrar o WhatsApp, preencha as duas linhas abaixo:
   whatsapp: https://wa.me/5511957826931
   whatsapp_label: "(11) 95782-6931"
+  # E-mail: escreva o endereço entre as aspas para o ícone aparecer
+  email: "jasminelabzx@gmail.com"
 
 exclude:
   - README.md

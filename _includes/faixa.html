@@ -1,5 +1,5 @@
 <header class="cab"{% if include.id %} id="{{ include.id }}"{% endif %}>
-  <p class="rot"><i></i>{{ include.n }}{% if include.total %} / {{ include.total }}{% endif %}</p>
-  <h2 class="cab-tit">{{ include.titulo }}</h2>
+  {% if include.n %}<p class="rot"><i></i>{{ include.n }}{% if include.total %} / {{ include.total }}{% endif %}</p>{% endif %}
+  <h2 class="cab-tit{% if include.classe %} {{ include.classe }}{% endif %}">{{ include.titulo }}</h2>
   {% if include.sub %}<p class="cab-sub">{{ include.sub }}</p>{% endif %}
 </header>

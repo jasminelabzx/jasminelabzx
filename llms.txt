@@ -3,9 +3,9 @@ layout: null
 permalink: /llms.txt
 sitemap: false
 ---
-# Jasmine · jasminelabz.com
+# Jasmine Portz · jasminelabz.com
 
-> Site de Jasmine, de São Paulo. Ela escreve sobre a interseção entre Direito, tecnologia, Legal Operations (Legal Ops), IA aplicada ao Direito e copywriting de resposta direta (direct response). Não é um escritório de advocacia: é o portfólio dela e os artigos que ela publica.
+> Site de Jasmine Portz, entre São Paulo e Balneário Camboriú. Ela escreve sobre a interseção entre Direito, tecnologia, Legal Operations (Legal Ops), IA aplicada ao Direito e copywriting de resposta direta (direct response). Não é um escritório de advocacia: é o portfólio dela e os artigos que ela publica.
 
 Formada em Direito pela UFPR, com pós-graduação em Direito Público, apresenta-se como empreendedora e advogada de formação. Atuou em órgãos de decisão política e de gestão no setor público: recuperou cerca de R$ 6 milhões para um município com estratégia tributária e foi coautora do Plano de Recuperação de Curitiba, que reverteu um déficit de R$ 2,1 bilhões e levou a capital à nota máxima de capacidade de pagamento do Tesouro Nacional. Desenvolve soluções em LegalOps, dados e IA aplicada, impulsionadas por copywriting de resposta direta. Também estuda teatro e pinta.
 
@@ -14,7 +14,7 @@ Formada em Direito pela UFPR, com pós-graduação em Direito Público, apresent
 - [{{ post.titulo | default: post.title }}]({{ post.url | absolute_url }}): {{ post.description }}{% endfor %}
 
 ## Páginas
-- [Início e portfólio]({{ '/' | absolute_url }})
+- [Início: sobre, resultados, formação, artes e contato]({{ '/' | absolute_url }})
 - [Todos os posts]({{ '/posts/' | absolute_url }})
 - [Posts por tema]({{ '/temas/' | absolute_url }})
 
