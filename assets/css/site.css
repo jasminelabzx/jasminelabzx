@@ -15,8 +15,8 @@
   --larg:1200px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%;scroll-behavior:auto;background:var(--bg)}
-body{background:var(--bg);color:var(--t2);font-family:var(--texto);font-weight:300;font-size:17px;line-height:1.8;-webkit-font-smoothing:antialiased}
+html{-webkit-text-size-adjust:100%;scroll-behavior:auto;background:var(--bg);overflow-x:hidden}
+body{overflow-x:hidden;overflow-wrap:break-word;background:var(--bg);color:var(--t2);font-family:var(--texto);font-weight:300;font-size:17px;line-height:1.8;-webkit-font-smoothing:antialiased}
 img,svg{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 b,strong{font-weight:500;color:var(--t1)}
@@ -35,14 +35,14 @@ main,.topo,.rodape{position:relative;z-index:1}
 .rot,.periodo,.num-rot,.papel,.meta,.painel-rot,.linha-tag,.item-n,.ler,.btn,.menu a,.marca,.rodape,.specs dt,.contatos span,.art-temas a{
   font-family:var(--titulo);font-weight:400;font-size:12px;line-height:1.6;letter-spacing:.24em;text-transform:uppercase}
 .rot{display:flex;align-items:center;gap:14px;color:var(--amb-t)}
-.rot i{display:block;width:3px;height:14px;background:var(--amb)}
+.rot i{display:block;flex:none;width:4px;height:16px;background:var(--amb)}
 .rot a{color:var(--amb-t)}
 
 /* topo */
 .topo{position:absolute;top:0;left:0;right:0;z-index:5}
-.topo-in{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:34px 0}
+.topo-in{display:flex;justify-content:flex-end;align-items:center;gap:24px;padding:34px 0}
 .marca{color:var(--t1);font-weight:500;letter-spacing:.3em}
-.menu{display:flex;gap:40px}
+.menu{display:flex;flex-wrap:wrap;gap:0 36px}
 .menu a{color:var(--t3);padding:12px 0}
 .menu a:hover{color:var(--t1)}
 body:not(.inicio) main{padding-top:120px}
@@ -62,12 +62,12 @@ body:not(.inicio) main{padding-top:120px}
 .linha-tag{color:var(--t3);max-width:760px;letter-spacing:.2em}
 .hero-txt{max-width:540px;margin-top:28px;color:var(--t2)}
 .local{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:14px;color:var(--t3)}
-.local svg{width:15px;height:15px;fill:none;stroke:var(--amb);stroke-width:1}
+.local svg{width:16px;height:16px;fill:none;stroke:var(--amb);stroke-width:1.6}
 .acoes{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:40px}
 .btn{display:inline-flex;align-items:center;gap:12px;white-space:nowrap;min-height:48px;padding:0 24px;color:var(--t2);border:1px solid rgba(22,23,26,.32);background:rgba(169,170,174,.55)}
 .btn span{color:var(--t1);letter-spacing:0}
 .btn:hover{border-color:rgba(22,23,26,.6);color:var(--t1)}
-.btn.principal{color:var(--t1);border-color:rgba(22,23,26,.45);border-left:2px solid var(--amb)}
+.btn.principal{color:var(--t1);border-color:rgba(22,23,26,.45);border-left:4px solid var(--amb)}
 .btn.principal:hover{border-color:var(--amb)}
 
 /* barra de abas */
@@ -77,7 +77,7 @@ body:not(.inicio) main{padding-top:120px}
 .abas a{position:relative;flex:none;display:inline-flex;align-items:center;min-height:64px;font-family:var(--titulo);font-weight:400;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--t3)}
 .abas a:hover{color:var(--t1)}
 .abas a.ativa{color:var(--t1)}
-.abas a.ativa::after{content:"";position:absolute;left:0;right:.24em;bottom:-1px;height:2px;background:var(--amb)}
+.abas a.ativa::after{content:"";position:absolute;left:0;right:.24em;bottom:-1px;height:3px;background:var(--amb)}
 .aba[hidden]{display:none}
 .com-abas .aba{padding-top:110px}
 
@@ -102,7 +102,7 @@ body:not(.inicio) main{padding-top:120px}
 
 /* itens numerados (caixinha âmbar na ponta da linha) */
 .item,.cargo{position:relative;border-top:1px solid var(--linha);padding-top:38px}
-.item-n{position:absolute;top:-1px;right:0;width:38px;height:38px;text-align:center;line-height:36px;border:1px solid var(--amb);color:var(--amb-t);letter-spacing:.06em;font-size:12px}
+.item-n{position:absolute;top:-1px;right:0;width:38px;height:38px;text-align:center;line-height:36px;border:2px solid var(--amb);color:var(--amb-t);letter-spacing:.06em;font-size:12px}
 .item h3,.cargo h3{font-family:var(--titulo);font-weight:400;color:var(--t1);text-transform:uppercase;font-size:17px;line-height:1.5;letter-spacing:.18em;padding-right:60px}
 .item h3+p{margin-top:18px}
 .dupla{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:90px}
@@ -165,6 +165,8 @@ body:not(.inicio) main{padding-top:120px}
 .estreito{max-width:700px}
 .artigo{padding-top:60px}
 .art-tit{margin-top:28px;font-family:var(--titulo);font-weight:300;color:var(--t1);font-size:clamp(30px,4vw,46px);line-height:1.2;letter-spacing:.01em}
+.art-autor{margin-top:18px;font-size:14px;color:var(--t3)}
+.art-autor a{color:var(--t1);border-bottom:2px solid var(--amb)}
 .art-lead{margin-top:22px;font-size:19px;color:var(--t2)}
 .art-temas{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:20px}
 .art-temas a{display:inline-flex;align-items:center;min-height:44px;color:var(--amb-t)}
@@ -178,19 +180,36 @@ body:not(.inicio) main{padding-top:120px}
 .texto ul,.texto ol{padding-left:22px}
 .texto li+li{margin-top:10px}
 .texto li::marker{color:var(--amb)}
-.texto a{color:var(--t1);border-bottom:1px solid var(--amb)}
-.texto blockquote{border-left:2px solid var(--amb);padding-left:22px;color:var(--t1)}
+.texto a{color:var(--t1);border-bottom:2px solid var(--amb)}
+.texto blockquote{border-left:4px solid var(--amb);padding-left:22px;color:var(--t1)}
 .texto code{font-size:.9em;background:rgba(22,23,26,.07);padding:2px 6px}
 .texto pre{margin-top:22px;padding:18px;background:var(--painel);overflow-x:auto;font-size:14px}
 .texto hr{border:0;border-top:1px solid var(--linha);margin:48px 0}
 .art-fim{margin-top:80px;padding-top:32px;border-top:1px solid var(--linha)}
-.art-fim a:not(.ler){color:var(--t1);border-bottom:1px solid var(--amb)}
+.art-fim a:not(.ler){color:var(--t1);border-bottom:2px solid var(--amb)}
+
+/* v3: frentes, coluna lateral em texto, trajetória, painéis, nota */
+.linha-tag sup{font-size:.8em;margin-left:2px;color:var(--amb)}
+.frentes h3{font-family:var(--titulo);font-weight:300;color:var(--t1);text-transform:uppercase;font-size:20px;line-height:1.35;letter-spacing:.14em;margin-bottom:10px}
+.frentes>div{border-top:2px solid var(--amb)}
+.lado-txt{font-family:var(--titulo);font-weight:400;color:var(--t1);font-size:15px;line-height:1.55;letter-spacing:.04em;border-left:3px solid var(--amb);padding-left:14px;max-width:240px}
+.lado-txt+.lado-txt{margin-top:16px}
+.lado-txt+.num{margin-top:26px}
+.trajetoria{margin-top:110px;border-top:1px solid var(--linha);padding-top:38px}
+.specs.duas{grid-template-columns:repeat(2,1fr)}
+.trajetoria .specs{margin-top:36px}
+.painel-sub,.painel-lin{margin-top:56px;text-align:center;font-family:var(--titulo);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--t3)}
+.painel-lin{margin-top:14px;text-transform:none;letter-spacing:.04em;font-size:15px}
+.painel-sub+.specs{margin-top:32px}
+.rodape-nota{width:100%;font-size:10px;letter-spacing:.12em}
+.contatos{margin-top:40px}
+.cab-tit,.painel-tit,.frase,.nome,.item h3,.cargo h3{overflow-wrap:break-word;hyphens:auto}
 
 /* tablet */
 @media (max-width:980px){
   .col{margin-left:0}
   .cargo-grid{grid-template-columns:1fr}
-  .cargo-lado{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;margin-bottom:28px;padding-right:60px}
+  .cargo-lado{display:block;margin-bottom:28px;padding-right:60px}
   .cargo-lado .periodo{width:100%;margin-bottom:6px}
   .cargo-lado .num{font-size:40px}
   .num-leg{margin-top:0}
@@ -235,4 +254,17 @@ body:not(.inicio) main{padding-top:120px}
   .rodape-in{flex-direction:column;align-items:flex-start}
   .post-item h3{font-size:22px}
   .texto{font-size:17px}
+
+  .menu{gap:0 18px}
+  .menu a{padding:8px 0}
+  .topo-in{justify-content:flex-start}
+  .cab-tit{font-size:26px;letter-spacing:.12em}
+  .painel-tit{font-size:22px;letter-spacing:.14em;margin-right:-.14em}
+  .item h3,.cargo h3{font-size:15px;letter-spacing:.1em}
+  .frentes h3{font-size:17px}
+  .specs.duas{grid-template-columns:1fr}
+  .lado-txt{max-width:none}
+  .cargo-lado{display:block;padding-right:0}
+  .trajetoria{margin-top:80px}
+  .hero-in{padding-top:140px}
 }

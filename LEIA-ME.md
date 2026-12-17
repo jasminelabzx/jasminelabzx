@@ -17,20 +17,30 @@ Site estático feito com Jekyll, que o GitHub Pages monta sozinho e de graça. V
 
 ## Publicar um post novo
 
-Crie um arquivo em `_posts/` com o nome `AAAA-MM-DD-titulo-do-post.md`, começando assim:
+No GitHub: Add file > Create new file. No nome, escreva `_posts/AAAA-MM-DD-palavras-do-endereco.md` (as palavras viram o endereço: jasminelabz.com/posts/palavras-do-endereco/). Comece assim:
 
 ```
 ---
-title: "Título do post"
+layout: post
+title: "Título curto para o Google (até uns 50 caracteres)"
+titulo: "Título completo que aparece no topo do post"
+description: "Uma frase de até uns 155 caracteres que aparece no Google."
 resumo: "Uma ou duas frases que aparecem na lista de posts."
-temas: [IA, Carreira]
+temas: [IA, Direito]
 capa: /assets/img/nome-da-imagem.png   # opcional
+image: /assets/img/nome-da-imagem.png  # opcional, imagem do link compartilhado
 ---
 
-Texto do post em Markdown.
+Texto do post em Markdown. Subtítulos começam com ##.
 ```
 
-Imagens vão em `assets/img/`. O site atualiza sozinho alguns minutos depois do commit.
+Clique em Commit changes. O site atualiza sozinho alguns minutos depois. A data do nome não pode ser no futuro, senão o post não aparece até chegar o dia.
+
+Imagens vão em `assets/img/` (Add file > Upload files dentro dessa pasta).
+
+## Google e respostas de IA
+
+O site já gera sozinho: `sitemap.xml` (lista de páginas para o Google), `robots.txt`, `llms.txt` (resumo para IAs), título e descrição de cada página e os dados estruturados (quem é a autora e cada artigo).
 
 ## Contatos
 

@@ -1,8 +1,11 @@
 ---
 layout: post
-title: "Como ensinar a IA a escrever peças jurídicas no seu estilo"
+title: "IA para peças jurídicas: como ensinar o seu estilo"
+titulo: "Como ensinar a IA a escrever peças jurídicas no seu estilo"
+description: "Sete passos para a IA minutar peças jurídicas no seu estilo: peças-modelo, guia de estilo, contexto, estratégia, fontes limitadas, sigilo e revisão."
 resumo: "Sete passos pra fazer a IA minutar peças no seu estilo, com segurança. O segundo é o que quase ninguém faz."
 temas: [IA, Direito]
+image: /assets/img/capa-artigo-ia-pecas.png
 capa: /assets/img/capa-artigo-ia-pecas.png
 capa_alt: "Comparação entre um pedido de uma linha, que gera texto genérico, e um briefing completo com contexto, peças anteriores, estratégia e documentos, que gera uma peça no seu estilo."
 ---

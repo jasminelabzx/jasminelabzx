@@ -3,20 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{% seo %}
+<title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}</title>
+{% seo title=false %}
 <link rel="preload" href="{{ '/assets/fonts/barlow-extralight.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ '/assets/fonts/nunito.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/img/favicon-32.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 {% feed_meta %}
+{% include pessoa.html %}
 </head>
 <body{% if page.url == "/" %} class="inicio"{% endif %}>
 <div class="grade" aria-hidden="true"></div>
 <header class="topo">
   <div class="wrap topo-in">
-    <a class="marca" href="{{ '/' | relative_url }}">Jasmine</a>
     <nav class="menu" aria-label="Menu">
       <a href="{{ '/' | relative_url }}#sobre">Sobre</a>
-      <a href="{{ '/' | relative_url }}#experiencia">Experiência</a>
+      <a href="{{ '/' | relative_url }}#resultados">Resultados</a>
+      <a href="{{ '/' | relative_url }}#formacao">Formação</a>
+      <a href="{{ '/' | relative_url }}#artes">Artes</a>
       <a href="{{ '/posts/' | relative_url }}">Posts</a>
       <a href="{{ '/' | relative_url }}#contato">Contato</a>
     </nav>
@@ -35,6 +41,7 @@
       <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
     </p>
     <p>© {{ site.time | date: '%Y' }}</p>
+    <p class="rodape-nota">* OAB inativa por incompatibilidade de cargo</p>
   </div>
 </footer>
 </body>
